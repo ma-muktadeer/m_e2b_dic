@@ -32,12 +32,12 @@ Perfect for learners, travelers, and professionals who need quick and comprehens
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/english-to-bangla-dictionary.git
+   git clone https://github.com/ma-muktadeer/m_e2b_dic.git
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd english-to-bangla-dictionary
+   cd m_e2b_dic
    ```
 
 3. Install dependencies:
